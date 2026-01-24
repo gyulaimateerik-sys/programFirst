@@ -1,0 +1,23 @@
+C:\Users\mg440265\source\repos\Login screen\obj\Debug\Login screen.vbproj.AssemblyReference.cache
+C:\Users\mg440265\source\repos\Login screen\obj\Debug\Login_screen.LoginForm.resources
+C:\Users\mg440265\source\repos\Login screen\obj\Debug\Login_screen.Resources.resources
+C:\Users\mg440265\source\repos\Login screen\obj\Debug\Login screen.vbproj.GenerateResource.cache
+C:\Users\mg440265\source\repos\Login screen\obj\Debug\Login screen.vbproj.CoreCompileInputs.cache
+C:\Users\mg440265\source\repos\Login screen\bin\Debug\Login screen.exe.config
+C:\Users\mg440265\source\repos\Login screen\bin\Debug\Login screen.exe
+C:\Users\mg440265\source\repos\Login screen\bin\Debug\Login screen.pdb
+C:\Users\mg440265\source\repos\Login screen\bin\Debug\Login screen.xml
+C:\Users\mg440265\source\repos\Login screen\obj\Debug\Login screen.exe
+C:\Users\mg440265\source\repos\Login screen\obj\Debug\Login screen.xml
+C:\Users\mg440265\source\repos\Login screen\obj\Debug\Login screen.pdb
+C:\Users\Csaba\source\repos\courseworkPrototype1\Login screen\bin\Debug\Login screen.exe.config
+C:\Users\Csaba\source\repos\courseworkPrototype1\Login screen\bin\Debug\Login screen.exe
+C:\Users\Csaba\source\repos\courseworkPrototype1\Login screen\bin\Debug\Login screen.pdb
+C:\Users\Csaba\source\repos\courseworkPrototype1\Login screen\bin\Debug\Login screen.xml
+C:\Users\Csaba\source\repos\courseworkPrototype1\Login screen\obj\Debug\Login_screen.LoginForm.resources
+C:\Users\Csaba\source\repos\courseworkPrototype1\Login screen\obj\Debug\Login_screen.Resources.resources
+C:\Users\Csaba\source\repos\courseworkPrototype1\Login screen\obj\Debug\Login screen.vbproj.GenerateResource.cache
+C:\Users\Csaba\source\repos\courseworkPrototype1\Login screen\obj\Debug\Login screen.vbproj.CoreCompileInputs.cache
+C:\Users\Csaba\source\repos\courseworkPrototype1\Login screen\obj\Debug\Login screen.exe
+C:\Users\Csaba\source\repos\courseworkPrototype1\Login screen\obj\Debug\Login screen.xml
+C:\Users\Csaba\source\repos\courseworkPrototype1\Login screen\obj\Debug\Login screen.pdb

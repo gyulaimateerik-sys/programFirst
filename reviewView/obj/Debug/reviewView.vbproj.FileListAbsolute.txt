@@ -1,0 +1,17 @@
+C:\Users\mg440265\source\repos\reviewView\bin\Debug\reviewView.exe.config
+C:\Users\mg440265\source\repos\reviewView\bin\Debug\reviewView.exe
+C:\Users\mg440265\source\repos\reviewView\bin\Debug\reviewView.pdb
+C:\Users\mg440265\source\repos\reviewView\bin\Debug\reviewView.xml
+C:\Users\mg440265\source\repos\reviewView\bin\Debug\System.Data.SQLite.dll
+C:\Users\mg440265\source\repos\reviewView\bin\Debug\System.Data.SQLite.xml
+C:\Users\mg440265\source\repos\reviewView\obj\Debug\reviewView.vbproj.AssemblyReference.cache
+C:\Users\mg440265\source\repos\reviewView\obj\Debug\reviewView.Resources.resources
+C:\Users\mg440265\source\repos\reviewView\obj\Debug\reviewView.vbproj.GenerateResource.cache
+C:\Users\mg440265\source\repos\reviewView\obj\Debug\reviewView.vbproj.CoreCompileInputs.cache
+C:\Users\mg440265\source\repos\reviewView\obj\Debug\reviewView.vbproj.Up2Date
+C:\Users\mg440265\source\repos\reviewView\obj\Debug\reviewView.exe
+C:\Users\mg440265\source\repos\reviewView\obj\Debug\reviewView.xml
+C:\Users\mg440265\source\repos\reviewView\obj\Debug\reviewView.pdb
+C:\Users\mg440265\source\repos\reviewView\obj\Debug\reviewView.ReviewCard.resources
+C:\Users\mg440265\source\repos\reviewView\obj\Debug\reviewView.ReviewViewerForm.resources
+C:\Users\mg440265\source\repos\reviewView\obj\Debug\reviewView.exe.config

@@ -1,0 +1,12 @@
+C:\Users\Csaba\source\repos\courseworkPrototype1\Client message\bin\Debug\Client message.exe.config
+C:\Users\Csaba\source\repos\courseworkPrototype1\Client message\bin\Debug\Client message.exe
+C:\Users\Csaba\source\repos\courseworkPrototype1\Client message\bin\Debug\Client message.pdb
+C:\Users\Csaba\source\repos\courseworkPrototype1\Client message\bin\Debug\Client message.xml
+C:\Users\Csaba\source\repos\courseworkPrototype1\Client message\obj\Debug\Client message.vbproj.AssemblyReference.cache
+C:\Users\Csaba\source\repos\courseworkPrototype1\Client message\obj\Debug\Client_message.MessageToCustomerForm.resources
+C:\Users\Csaba\source\repos\courseworkPrototype1\Client message\obj\Debug\Client_message.Resources.resources
+C:\Users\Csaba\source\repos\courseworkPrototype1\Client message\obj\Debug\Client message.vbproj.GenerateResource.cache
+C:\Users\Csaba\source\repos\courseworkPrototype1\Client message\obj\Debug\Client message.vbproj.CoreCompileInputs.cache
+C:\Users\Csaba\source\repos\courseworkPrototype1\Client message\obj\Debug\Client message.exe
+C:\Users\Csaba\source\repos\courseworkPrototype1\Client message\obj\Debug\Client message.xml
+C:\Users\Csaba\source\repos\courseworkPrototype1\Client message\obj\Debug\Client message.pdb

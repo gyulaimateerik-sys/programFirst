@@ -1,0 +1,12 @@
+C:\Users\Csaba\source\repos\courseworkPrototype1\reviews\bin\Debug\reviews.exe.config
+C:\Users\Csaba\source\repos\courseworkPrototype1\reviews\bin\Debug\reviews.exe
+C:\Users\Csaba\source\repos\courseworkPrototype1\reviews\bin\Debug\reviews.pdb
+C:\Users\Csaba\source\repos\courseworkPrototype1\reviews\bin\Debug\reviews.xml
+C:\Users\Csaba\source\repos\courseworkPrototype1\reviews\obj\Debug\reviews.vbproj.AssemblyReference.cache
+C:\Users\Csaba\source\repos\courseworkPrototype1\reviews\obj\Debug\reviews.ReviewForm.resources
+C:\Users\Csaba\source\repos\courseworkPrototype1\reviews\obj\Debug\reviews.Resources.resources
+C:\Users\Csaba\source\repos\courseworkPrototype1\reviews\obj\Debug\reviews.vbproj.GenerateResource.cache
+C:\Users\Csaba\source\repos\courseworkPrototype1\reviews\obj\Debug\reviews.vbproj.CoreCompileInputs.cache
+C:\Users\Csaba\source\repos\courseworkPrototype1\reviews\obj\Debug\reviews.exe
+C:\Users\Csaba\source\repos\courseworkPrototype1\reviews\obj\Debug\reviews.xml
+C:\Users\Csaba\source\repos\courseworkPrototype1\reviews\obj\Debug\reviews.pdb

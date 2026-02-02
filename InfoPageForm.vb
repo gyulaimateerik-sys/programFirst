@@ -108,7 +108,7 @@ Public Class InfoPage1
 
     Private Sub ReviewButtonClient_Click(sender As Object, e As EventArgs) Handles ReviewButtonClient.Click
         Me.Hide()
-        Dim reviewsView As New reviewsRemake.ReviewForm()
+        Dim reviewsView As New reviewViewerRemake.ReviewViewerForm
         reviewsView.Show()
         reviewsView.InfoForm = Me
     End Sub
@@ -128,6 +128,7 @@ Public Class InfoPage1
         DBMaster.initBookTable()
         DBMaster.initRequestsTable()
         DBMaster.initReviewsTable()
+        DBMaster.initLoginTable()
     End Sub
 End Class
 
@@ -141,6 +142,10 @@ Module DBMaster
 
     Public ReadOnly connPathRev As String = IO.Path.Combine(CurDir(), "reviewsTable.db")
     Public ReadOnly connStrRev As String = $"Data Source = {connPathRev}"
+
+    Public ReadOnly connPathLogin As String = IO.Path.Combine(CurDir(), "clientInfo.db")
+    Public ReadOnly connStrLogin As String = $"Data Source = {connPathLogin}"
+
     Dim refreshedNum As Integer = 0
 
     Public Sub initBookTable()
@@ -172,7 +177,7 @@ Module DBMaster
 
 
             refreshedNum += 1
-            If refreshedNum = 3 Then
+            If refreshedNum = 4 Then
                 firstLoad = True
             End If
         End If
@@ -205,7 +210,7 @@ Module DBMaster
             End Using
 
             refreshedNum += 1
-            If refreshedNum = 3 Then
+            If refreshedNum = 4 Then
                 firstLoad = True
             End If
         End If
@@ -232,12 +237,37 @@ Module DBMaster
             End Using
 
             refreshedNum += 1
-            If refreshedNum = 3 Then
+            If refreshedNum = 4 Then
                 firstLoad = True
             End If
         End If
     End Sub
 
+    Public Sub initLoginTable()
+        Dim createTable As String = "CREATE TABLE IF NOT EXISTS clientInfoTable( 
+        Email TEXT,
+        Number TEXT,
+        Password TEXT
+)"
+        Dim refreshTable As String = "DROP TABLE IF EXISTS clientInfoTable"
+
+        If Not firstLoad Then
+            Using conn As New SQLiteConnection(connStrLogin)
+                conn.Open()
+                Using cmd As New SQLiteCommand(refreshTable, conn)
+                    cmd.ExecuteNonQuery()
+                End Using
+                Using cmd As New SQLiteCommand(createTable, conn)
+                    cmd.ExecuteNonQuery()
+                End Using
+                conn.Close()
+            End Using
+            refreshedNum += 1
+            If refreshedNum = 4 Then
+                firstLoad = True
+            End If
+        End If
+    End Sub
 
 
 End Module

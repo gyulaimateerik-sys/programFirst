@@ -23,8 +23,8 @@ Partial Class LoginForm
     <System.Diagnostics.DebuggerStepThrough()> _
     Private Sub InitializeComponent()
         Me.Header1 = New System.Windows.Forms.TextBox()
-        Me.InputBox1 = New System.Windows.Forms.TextBox()
-        Me.InputBox2 = New System.Windows.Forms.TextBox()
+        Me.EmailBox = New System.Windows.Forms.TextBox()
+        Me.PasswordBox = New System.Windows.Forms.TextBox()
         Me.FieldLabel2 = New System.Windows.Forms.TextBox()
         Me.FieldLabel1 = New System.Windows.Forms.TextBox()
         Me.LoginButton = New System.Windows.Forms.Button()
@@ -43,19 +43,21 @@ Partial Class LoginForm
         Me.Header1.TabStop = False
         Me.Header1.Text = "Account Login"
         '
-        'InputBox1
+        'EmailBox
         '
-        Me.InputBox1.Location = New System.Drawing.Point(272, 141)
-        Me.InputBox1.Name = "InputBox1"
-        Me.InputBox1.Size = New System.Drawing.Size(234, 20)
-        Me.InputBox1.TabIndex = 1
+        Me.EmailBox.BorderStyle = System.Windows.Forms.BorderStyle.None
+        Me.EmailBox.Location = New System.Drawing.Point(272, 141)
+        Me.EmailBox.Name = "EmailBox"
+        Me.EmailBox.Size = New System.Drawing.Size(234, 13)
+        Me.EmailBox.TabIndex = 1
         '
-        'InputBox2
+        'PasswordBox
         '
-        Me.InputBox2.Location = New System.Drawing.Point(272, 208)
-        Me.InputBox2.Name = "InputBox2"
-        Me.InputBox2.Size = New System.Drawing.Size(234, 20)
-        Me.InputBox2.TabIndex = 2
+        Me.PasswordBox.BorderStyle = System.Windows.Forms.BorderStyle.None
+        Me.PasswordBox.Location = New System.Drawing.Point(272, 208)
+        Me.PasswordBox.Name = "PasswordBox"
+        Me.PasswordBox.Size = New System.Drawing.Size(234, 13)
+        Me.PasswordBox.TabIndex = 2
         '
         'FieldLabel2
         '
@@ -103,8 +105,8 @@ Partial Class LoginForm
         Me.Controls.Add(Me.LoginButton)
         Me.Controls.Add(Me.FieldLabel1)
         Me.Controls.Add(Me.FieldLabel2)
-        Me.Controls.Add(Me.InputBox2)
-        Me.Controls.Add(Me.InputBox1)
+        Me.Controls.Add(Me.PasswordBox)
+        Me.Controls.Add(Me.EmailBox)
         Me.Controls.Add(Me.Header1)
         Me.Name = "LoginForm"
         Me.Text = "Login form"
@@ -114,8 +116,8 @@ Partial Class LoginForm
     End Sub
 
     Friend WithEvents Header1 As TextBox
-    Friend WithEvents InputBox1 As TextBox
-    Friend WithEvents InputBox2 As TextBox
+    Friend WithEvents EmailBox As TextBox
+    Friend WithEvents PasswordBox As TextBox
     Friend WithEvents FieldLabel2 As TextBox
     Friend WithEvents FieldLabel1 As TextBox
     Friend WithEvents LoginButton As Button

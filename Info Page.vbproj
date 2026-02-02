@@ -142,10 +142,6 @@
       <Project>{b3c57453-2d2d-4455-9619-d8cea6ee9003}</Project>
       <Name>reviewsRemake</Name>
     </ProjectReference>
-    <ProjectReference Include="..\reviewViewerRemake\reviewViewerRemake.vbproj">
-      <Project>{df6b2811-2c23-4d03-9a13-34ee2de52ec5}</Project>
-      <Name>reviewViewerRemake</Name>
-    </ProjectReference>
     <ProjectReference Include="Bookingconsiderationform\Bookingconsiderationform.vbproj">
       <Project>{2032ea83-270b-4528-a714-a01f4cca22cb}</Project>
       <Name>Bookingconsiderationform</Name>
@@ -169,6 +165,10 @@
     <ProjectReference Include="Login screen\Login screen.vbproj">
       <Project>{332d0795-80fd-4f22-b2e1-158f42d82d8f}</Project>
       <Name>Login screen</Name>
+    </ProjectReference>
+    <ProjectReference Include="reviewViewerRemake\reviewViewerRemake.vbproj">
+      <Project>{df6b2811-2c23-4d03-9a13-34ee2de52ec5}</Project>
+      <Name>reviewViewerRemake</Name>
     </ProjectReference>
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.VisualBasic.targets" />

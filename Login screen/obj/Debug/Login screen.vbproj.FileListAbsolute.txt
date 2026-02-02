@@ -21,3 +21,7 @@ C:\Users\Csaba\source\repos\courseworkPrototype1\Login screen\obj\Debug\Login sc
 C:\Users\Csaba\source\repos\courseworkPrototype1\Login screen\obj\Debug\Login screen.exe
 C:\Users\Csaba\source\repos\courseworkPrototype1\Login screen\obj\Debug\Login screen.xml
 C:\Users\Csaba\source\repos\courseworkPrototype1\Login screen\obj\Debug\Login screen.pdb
+C:\Users\Csaba\source\repos\courseworkPrototype1\Login screen\bin\Debug\System.Data.SQLite.dll
+C:\Users\Csaba\source\repos\courseworkPrototype1\Login screen\bin\Debug\System.Data.SQLite.xml
+C:\Users\Csaba\source\repos\courseworkPrototype1\Login screen\obj\Debug\Login screen.vbproj.AssemblyReference.cache
+C:\Users\Csaba\source\repos\courseworkPrototype1\Login screen\obj\Debug\Login screen.vbproj.CopyComplete

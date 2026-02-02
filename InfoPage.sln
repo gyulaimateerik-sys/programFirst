@@ -7,8 +7,6 @@ Project("{F184B08F-C81C-45F6-A57F-5ABD9991F28F}") = "Info Page", "Info Page.vbpr
 EndProject
 Project("{F184B08F-C81C-45F6-A57F-5ABD9991F28F}") = "Login screen", "Login screen\Login screen.vbproj", "{332D0795-80FD-4F22-B2E1-158F42D82D8F}"
 EndProject
-Project("{F184B08F-C81C-45F6-A57F-5ABD9991F28F}") = "reviewViewerRemake", "..\reviewViewerRemake\reviewViewerRemake.vbproj", "{DF6B2811-2C23-4D03-9A13-34EE2DE52EC5}"
-EndProject
 Project("{F184B08F-C81C-45F6-A57F-5ABD9991F28F}") = "BookingForm", "BookingForm1\BookingForm.vbproj", "{2BD09B9E-0C85-4EB7-A407-776E7465EF61}"
 EndProject
 Project("{F184B08F-C81C-45F6-A57F-5ABD9991F28F}") = "Customer Message", "Customer Message\Customer Message.vbproj", "{5D78018D-9000-46BF-9A51-DBA62A1AAF63}"
@@ -20,6 +18,8 @@ EndProject
 Project("{F184B08F-C81C-45F6-A57F-5ABD9991F28F}") = "Client message", "Client message\Client message.vbproj", "{4C638903-A085-4503-B6AA-3F35A20BD634}"
 EndProject
 Project("{F184B08F-C81C-45F6-A57F-5ABD9991F28F}") = "reviewsRemake", "..\reviewsRemake\reviewsRemake.vbproj", "{B3C57453-2D2D-4455-9619-D8CEA6EE9003}"
+EndProject
+Project("{F184B08F-C81C-45F6-A57F-5ABD9991F28F}") = "reviewViewerRemake", "reviewViewerRemake\reviewViewerRemake.vbproj", "{DF6B2811-2C23-4D03-9A13-34EE2DE52EC5}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -35,10 +35,6 @@ Global
 		{332D0795-80FD-4F22-B2E1-158F42D82D8F}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{332D0795-80FD-4F22-B2E1-158F42D82D8F}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{332D0795-80FD-4F22-B2E1-158F42D82D8F}.Release|Any CPU.Build.0 = Release|Any CPU
-		{DF6B2811-2C23-4D03-9A13-34EE2DE52EC5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
-		{DF6B2811-2C23-4D03-9A13-34EE2DE52EC5}.Debug|Any CPU.Build.0 = Debug|Any CPU
-		{DF6B2811-2C23-4D03-9A13-34EE2DE52EC5}.Release|Any CPU.ActiveCfg = Release|Any CPU
-		{DF6B2811-2C23-4D03-9A13-34EE2DE52EC5}.Release|Any CPU.Build.0 = Release|Any CPU
 		{2BD09B9E-0C85-4EB7-A407-776E7465EF61}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
 		{2BD09B9E-0C85-4EB7-A407-776E7465EF61}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{2BD09B9E-0C85-4EB7-A407-776E7465EF61}.Release|Any CPU.ActiveCfg = Release|Any CPU
@@ -63,6 +59,10 @@ Global
 		{B3C57453-2D2D-4455-9619-D8CEA6EE9003}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{B3C57453-2D2D-4455-9619-D8CEA6EE9003}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{B3C57453-2D2D-4455-9619-D8CEA6EE9003}.Release|Any CPU.Build.0 = Release|Any CPU
+		{DF6B2811-2C23-4D03-9A13-34EE2DE52EC5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DF6B2811-2C23-4D03-9A13-34EE2DE52EC5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DF6B2811-2C23-4D03-9A13-34EE2DE52EC5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DF6B2811-2C23-4D03-9A13-34EE2DE52EC5}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE

@@ -22,35 +22,35 @@ Partial Class BookingForm
     'Do not modify it using the code editor.
     <System.Diagnostics.DebuggerStepThrough()>
     Private Sub InitializeComponent()
-        Dim ListViewItem1 As System.Windows.Forms.ListViewItem = New System.Windows.Forms.ListViewItem("10:00")
-        Dim ListViewItem2 As System.Windows.Forms.ListViewItem = New System.Windows.Forms.ListViewItem("10:30")
-        Dim ListViewItem3 As System.Windows.Forms.ListViewItem = New System.Windows.Forms.ListViewItem("11:00")
-        Dim ListViewItem4 As System.Windows.Forms.ListViewItem = New System.Windows.Forms.ListViewItem("11:30")
-        Dim ListViewItem5 As System.Windows.Forms.ListViewItem = New System.Windows.Forms.ListViewItem("12:00")
-        Dim ListViewItem6 As System.Windows.Forms.ListViewItem = New System.Windows.Forms.ListViewItem("12:30")
-        Dim ListViewItem7 As System.Windows.Forms.ListViewItem = New System.Windows.Forms.ListViewItem("13:00")
-        Dim ListViewItem8 As System.Windows.Forms.ListViewItem = New System.Windows.Forms.ListViewItem("13:30")
-        Dim ListViewItem9 As System.Windows.Forms.ListViewItem = New System.Windows.Forms.ListViewItem("14:00")
-        Dim ListViewItem10 As System.Windows.Forms.ListViewItem = New System.Windows.Forms.ListViewItem("14:30")
-        Dim ListViewItem11 As System.Windows.Forms.ListViewItem = New System.Windows.Forms.ListViewItem("15:00")
-        Dim ListViewItem12 As System.Windows.Forms.ListViewItem = New System.Windows.Forms.ListViewItem("15:30")
-        Dim ListViewItem13 As System.Windows.Forms.ListViewItem = New System.Windows.Forms.ListViewItem("16:00")
-        Dim ListViewItem14 As System.Windows.Forms.ListViewItem = New System.Windows.Forms.ListViewItem("11:30")
-        Dim ListViewItem15 As System.Windows.Forms.ListViewItem = New System.Windows.Forms.ListViewItem("12:00")
-        Dim ListViewItem16 As System.Windows.Forms.ListViewItem = New System.Windows.Forms.ListViewItem("12:30")
-        Dim ListViewItem17 As System.Windows.Forms.ListViewItem = New System.Windows.Forms.ListViewItem("13:00")
-        Dim ListViewItem18 As System.Windows.Forms.ListViewItem = New System.Windows.Forms.ListViewItem("13:30")
-        Dim ListViewItem19 As System.Windows.Forms.ListViewItem = New System.Windows.Forms.ListViewItem("14:00")
-        Dim ListViewItem20 As System.Windows.Forms.ListViewItem = New System.Windows.Forms.ListViewItem("14:30")
-        Dim ListViewItem21 As System.Windows.Forms.ListViewItem = New System.Windows.Forms.ListViewItem("15:00")
-        Dim ListViewItem22 As System.Windows.Forms.ListViewItem = New System.Windows.Forms.ListViewItem("15:30")
-        Dim ListViewItem23 As System.Windows.Forms.ListViewItem = New System.Windows.Forms.ListViewItem("16:00")
-        Dim ListViewItem24 As System.Windows.Forms.ListViewItem = New System.Windows.Forms.ListViewItem("16:30")
-        Dim ListViewItem25 As System.Windows.Forms.ListViewItem = New System.Windows.Forms.ListViewItem("17:00")
-        Dim ListViewItem26 As System.Windows.Forms.ListViewItem = New System.Windows.Forms.ListViewItem("17:30")
-        Dim ListViewItem27 As System.Windows.Forms.ListViewItem = New System.Windows.Forms.ListViewItem("18:00")
-        Dim ListViewItem28 As System.Windows.Forms.ListViewItem = New System.Windows.Forms.ListViewItem("18:30")
-        Dim ListViewItem29 As System.Windows.Forms.ListViewItem = New System.Windows.Forms.ListViewItem("19:00")
+        Dim ListViewItem30 As System.Windows.Forms.ListViewItem = New System.Windows.Forms.ListViewItem("10:00")
+        Dim ListViewItem31 As System.Windows.Forms.ListViewItem = New System.Windows.Forms.ListViewItem("10:30")
+        Dim ListViewItem32 As System.Windows.Forms.ListViewItem = New System.Windows.Forms.ListViewItem("11:00")
+        Dim ListViewItem33 As System.Windows.Forms.ListViewItem = New System.Windows.Forms.ListViewItem("11:30")
+        Dim ListViewItem34 As System.Windows.Forms.ListViewItem = New System.Windows.Forms.ListViewItem("12:00")
+        Dim ListViewItem35 As System.Windows.Forms.ListViewItem = New System.Windows.Forms.ListViewItem("12:30")
+        Dim ListViewItem36 As System.Windows.Forms.ListViewItem = New System.Windows.Forms.ListViewItem("13:00")
+        Dim ListViewItem37 As System.Windows.Forms.ListViewItem = New System.Windows.Forms.ListViewItem("13:30")
+        Dim ListViewItem38 As System.Windows.Forms.ListViewItem = New System.Windows.Forms.ListViewItem("14:00")
+        Dim ListViewItem39 As System.Windows.Forms.ListViewItem = New System.Windows.Forms.ListViewItem("14:30")
+        Dim ListViewItem40 As System.Windows.Forms.ListViewItem = New System.Windows.Forms.ListViewItem("15:00")
+        Dim ListViewItem41 As System.Windows.Forms.ListViewItem = New System.Windows.Forms.ListViewItem("15:30")
+        Dim ListViewItem42 As System.Windows.Forms.ListViewItem = New System.Windows.Forms.ListViewItem("16:00")
+        Dim ListViewItem43 As System.Windows.Forms.ListViewItem = New System.Windows.Forms.ListViewItem("11:30")
+        Dim ListViewItem44 As System.Windows.Forms.ListViewItem = New System.Windows.Forms.ListViewItem("12:00")
+        Dim ListViewItem45 As System.Windows.Forms.ListViewItem = New System.Windows.Forms.ListViewItem("12:30")
+        Dim ListViewItem46 As System.Windows.Forms.ListViewItem = New System.Windows.Forms.ListViewItem("13:00")
+        Dim ListViewItem47 As System.Windows.Forms.ListViewItem = New System.Windows.Forms.ListViewItem("13:30")
+        Dim ListViewItem48 As System.Windows.Forms.ListViewItem = New System.Windows.Forms.ListViewItem("14:00")
+        Dim ListViewItem49 As System.Windows.Forms.ListViewItem = New System.Windows.Forms.ListViewItem("14:30")
+        Dim ListViewItem50 As System.Windows.Forms.ListViewItem = New System.Windows.Forms.ListViewItem("15:00")
+        Dim ListViewItem51 As System.Windows.Forms.ListViewItem = New System.Windows.Forms.ListViewItem("15:30")
+        Dim ListViewItem52 As System.Windows.Forms.ListViewItem = New System.Windows.Forms.ListViewItem("16:00")
+        Dim ListViewItem53 As System.Windows.Forms.ListViewItem = New System.Windows.Forms.ListViewItem("16:30")
+        Dim ListViewItem54 As System.Windows.Forms.ListViewItem = New System.Windows.Forms.ListViewItem("17:00")
+        Dim ListViewItem55 As System.Windows.Forms.ListViewItem = New System.Windows.Forms.ListViewItem("17:30")
+        Dim ListViewItem56 As System.Windows.Forms.ListViewItem = New System.Windows.Forms.ListViewItem("18:00")
+        Dim ListViewItem57 As System.Windows.Forms.ListViewItem = New System.Windows.Forms.ListViewItem("18:30")
+        Dim ListViewItem58 As System.Windows.Forms.ListViewItem = New System.Windows.Forms.ListViewItem("19:00")
         Me.NameBox = New System.Windows.Forms.TextBox()
         Me.EmailBox = New System.Windows.Forms.TextBox()
         Me.NumberBox = New System.Windows.Forms.TextBox()
@@ -80,7 +80,7 @@ Partial Class BookingForm
         '
         Me.NameBox.BorderStyle = System.Windows.Forms.BorderStyle.None
         Me.NameBox.Font = New System.Drawing.Font("Microsoft Sans Serif", 15.75!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.NameBox.Location = New System.Drawing.Point(264, 83)
+        Me.NameBox.Location = New System.Drawing.Point(212, 105)
         Me.NameBox.Name = "NameBox"
         Me.NameBox.Size = New System.Drawing.Size(279, 24)
         Me.NameBox.TabIndex = 0
@@ -89,7 +89,7 @@ Partial Class BookingForm
         '
         Me.EmailBox.BorderStyle = System.Windows.Forms.BorderStyle.None
         Me.EmailBox.Font = New System.Drawing.Font("Microsoft Sans Serif", 15.75!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.EmailBox.Location = New System.Drawing.Point(264, 128)
+        Me.EmailBox.Location = New System.Drawing.Point(212, 150)
         Me.EmailBox.Name = "EmailBox"
         Me.EmailBox.Size = New System.Drawing.Size(279, 24)
         Me.EmailBox.TabIndex = 1
@@ -98,7 +98,7 @@ Partial Class BookingForm
         '
         Me.NumberBox.BorderStyle = System.Windows.Forms.BorderStyle.None
         Me.NumberBox.Font = New System.Drawing.Font("Microsoft Sans Serif", 15.75!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.NumberBox.Location = New System.Drawing.Point(264, 170)
+        Me.NumberBox.Location = New System.Drawing.Point(212, 192)
         Me.NumberBox.Name = "NumberBox"
         Me.NumberBox.Size = New System.Drawing.Size(279, 24)
         Me.NumberBox.TabIndex = 2
@@ -107,7 +107,7 @@ Partial Class BookingForm
         '
         Me.LocationBox.BorderStyle = System.Windows.Forms.BorderStyle.None
         Me.LocationBox.Font = New System.Drawing.Font("Microsoft Sans Serif", 15.75!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.LocationBox.Location = New System.Drawing.Point(264, 212)
+        Me.LocationBox.Location = New System.Drawing.Point(212, 234)
         Me.LocationBox.Name = "LocationBox"
         Me.LocationBox.Size = New System.Drawing.Size(279, 24)
         Me.LocationBox.TabIndex = 3
@@ -116,7 +116,7 @@ Partial Class BookingForm
         '
         Me.InfoBox.BorderStyle = System.Windows.Forms.BorderStyle.None
         Me.InfoBox.Font = New System.Drawing.Font("Microsoft Sans Serif", 9.75!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(238, Byte))
-        Me.InfoBox.Location = New System.Drawing.Point(264, 634)
+        Me.InfoBox.Location = New System.Drawing.Point(212, 355)
         Me.InfoBox.Multiline = True
         Me.InfoBox.Name = "InfoBox"
         Me.InfoBox.Size = New System.Drawing.Size(307, 86)
@@ -126,7 +126,7 @@ Partial Class BookingForm
         '
         Me.QuestionBox.BorderStyle = System.Windows.Forms.BorderStyle.None
         Me.QuestionBox.Font = New System.Drawing.Font("Microsoft Sans Serif", 9.75!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(238, Byte))
-        Me.QuestionBox.Location = New System.Drawing.Point(264, 739)
+        Me.QuestionBox.Location = New System.Drawing.Point(212, 460)
         Me.QuestionBox.Multiline = True
         Me.QuestionBox.Name = "QuestionBox"
         Me.QuestionBox.Size = New System.Drawing.Size(307, 86)
@@ -137,7 +137,7 @@ Partial Class BookingForm
         Me.NameBoxLabel.BackColor = System.Drawing.SystemColors.ButtonShadow
         Me.NameBoxLabel.BorderStyle = System.Windows.Forms.BorderStyle.None
         Me.NameBoxLabel.Font = New System.Drawing.Font("Microsoft Sans Serif", 15.75!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.NameBoxLabel.Location = New System.Drawing.Point(125, 83)
+        Me.NameBoxLabel.Location = New System.Drawing.Point(73, 105)
         Me.NameBoxLabel.Name = "NameBoxLabel"
         Me.NameBoxLabel.ReadOnly = True
         Me.NameBoxLabel.Size = New System.Drawing.Size(106, 24)
@@ -149,7 +149,7 @@ Partial Class BookingForm
         Me.EmailBoxLabel.BackColor = System.Drawing.SystemColors.ButtonShadow
         Me.EmailBoxLabel.BorderStyle = System.Windows.Forms.BorderStyle.None
         Me.EmailBoxLabel.Font = New System.Drawing.Font("Microsoft Sans Serif", 15.75!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.EmailBoxLabel.Location = New System.Drawing.Point(83, 128)
+        Me.EmailBoxLabel.Location = New System.Drawing.Point(31, 150)
         Me.EmailBoxLabel.Name = "EmailBoxLabel"
         Me.EmailBoxLabel.ReadOnly = True
         Me.EmailBoxLabel.Size = New System.Drawing.Size(148, 24)
@@ -161,7 +161,7 @@ Partial Class BookingForm
         Me.NumberBoxLabel.BackColor = System.Drawing.SystemColors.ButtonShadow
         Me.NumberBoxLabel.BorderStyle = System.Windows.Forms.BorderStyle.None
         Me.NumberBoxLabel.Font = New System.Drawing.Font("Microsoft Sans Serif", 15.75!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.NumberBoxLabel.Location = New System.Drawing.Point(79, 170)
+        Me.NumberBoxLabel.Location = New System.Drawing.Point(27, 192)
         Me.NumberBoxLabel.Name = "NumberBoxLabel"
         Me.NumberBoxLabel.ReadOnly = True
         Me.NumberBoxLabel.Size = New System.Drawing.Size(148, 24)
@@ -173,7 +173,7 @@ Partial Class BookingForm
         Me.LocationBoxLabel.BackColor = System.Drawing.SystemColors.ButtonShadow
         Me.LocationBoxLabel.BorderStyle = System.Windows.Forms.BorderStyle.None
         Me.LocationBoxLabel.Font = New System.Drawing.Font("Microsoft Sans Serif", 15.75!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.LocationBoxLabel.Location = New System.Drawing.Point(83, 212)
+        Me.LocationBoxLabel.Location = New System.Drawing.Point(31, 234)
         Me.LocationBoxLabel.Name = "LocationBoxLabel"
         Me.LocationBoxLabel.ReadOnly = True
         Me.LocationBoxLabel.Size = New System.Drawing.Size(148, 24)
@@ -185,7 +185,7 @@ Partial Class BookingForm
         Me.InfoBoxLabel.BackColor = System.Drawing.SystemColors.ButtonShadow
         Me.InfoBoxLabel.BorderStyle = System.Windows.Forms.BorderStyle.None
         Me.InfoBoxLabel.Font = New System.Drawing.Font("Microsoft Sans Serif", 15.75!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.InfoBoxLabel.Location = New System.Drawing.Point(58, 626)
+        Me.InfoBoxLabel.Location = New System.Drawing.Point(6, 347)
         Me.InfoBoxLabel.Name = "InfoBoxLabel"
         Me.InfoBoxLabel.ReadOnly = True
         Me.InfoBoxLabel.Size = New System.Drawing.Size(173, 24)
@@ -197,7 +197,7 @@ Partial Class BookingForm
         Me.QuestionBoxLabel.BackColor = System.Drawing.SystemColors.ButtonShadow
         Me.QuestionBoxLabel.BorderStyle = System.Windows.Forms.BorderStyle.None
         Me.QuestionBoxLabel.Font = New System.Drawing.Font("Microsoft Sans Serif", 15.75!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.QuestionBoxLabel.Location = New System.Drawing.Point(123, 739)
+        Me.QuestionBoxLabel.Location = New System.Drawing.Point(71, 460)
         Me.QuestionBoxLabel.Name = "QuestionBoxLabel"
         Me.QuestionBoxLabel.ReadOnly = True
         Me.QuestionBoxLabel.Size = New System.Drawing.Size(108, 24)
@@ -209,7 +209,7 @@ Partial Class BookingForm
         Me.TitleBox.BackColor = System.Drawing.SystemColors.ButtonShadow
         Me.TitleBox.BorderStyle = System.Windows.Forms.BorderStyle.None
         Me.TitleBox.Font = New System.Drawing.Font("Microsoft Sans Serif", 24.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.TitleBox.Location = New System.Drawing.Point(174, 11)
+        Me.TitleBox.Location = New System.Drawing.Point(282, 12)
         Me.TitleBox.Name = "TitleBox"
         Me.TitleBox.ReadOnly = True
         Me.TitleBox.Size = New System.Drawing.Size(409, 37)
@@ -221,7 +221,7 @@ Partial Class BookingForm
         Me.SubmitButton.BackColor = System.Drawing.Color.FromArgb(CType(CType(128, Byte), Integer), CType(CType(255, Byte), Integer), CType(CType(128, Byte), Integer))
         Me.SubmitButton.FlatAppearance.BorderSize = 0
         Me.SubmitButton.FlatStyle = System.Windows.Forms.FlatStyle.Flat
-        Me.SubmitButton.Location = New System.Drawing.Point(282, 846)
+        Me.SubmitButton.Location = New System.Drawing.Point(417, 568)
         Me.SubmitButton.Name = "SubmitButton"
         Me.SubmitButton.Size = New System.Drawing.Size(169, 69)
         Me.SubmitButton.TabIndex = 15
@@ -233,7 +233,7 @@ Partial Class BookingForm
         Me.BackButton.BackColor = System.Drawing.Color.Teal
         Me.BackButton.FlatAppearance.BorderSize = 0
         Me.BackButton.FlatStyle = System.Windows.Forms.FlatStyle.Flat
-        Me.BackButton.Location = New System.Drawing.Point(23, 856)
+        Me.BackButton.Location = New System.Drawing.Point(158, 578)
         Me.BackButton.Name = "BackButton"
         Me.BackButton.Size = New System.Drawing.Size(100, 49)
         Me.BackButton.TabIndex = 16
@@ -243,7 +243,7 @@ Partial Class BookingForm
         'DateSelector
         '
         Me.DateSelector.BackColor = System.Drawing.SystemColors.ButtonShadow
-        Me.DateSelector.Location = New System.Drawing.Point(264, 272)
+        Me.DateSelector.Location = New System.Drawing.Point(677, 105)
         Me.DateSelector.MaxSelectionCount = 1
         Me.DateSelector.MinDate = New Date(2026, 1, 17, 0, 0, 0, 0)
         Me.DateSelector.Name = "DateSelector"
@@ -256,7 +256,7 @@ Partial Class BookingForm
         Me.DateLabel.BackColor = System.Drawing.SystemColors.ButtonShadow
         Me.DateLabel.BorderStyle = System.Windows.Forms.BorderStyle.None
         Me.DateLabel.Font = New System.Drawing.Font("Microsoft Sans Serif", 15.75!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(238, Byte))
-        Me.DateLabel.Location = New System.Drawing.Point(115, 272)
+        Me.DateLabel.Location = New System.Drawing.Point(528, 105)
         Me.DateLabel.Name = "DateLabel"
         Me.DateLabel.ReadOnly = True
         Me.DateLabel.Size = New System.Drawing.Size(113, 24)
@@ -271,34 +271,34 @@ Partial Class BookingForm
         Me.StartSelector.CheckBoxes = True
         Me.StartSelector.HeaderStyle = System.Windows.Forms.ColumnHeaderStyle.None
         Me.StartSelector.HideSelection = False
-        ListViewItem1.Checked = True
-        ListViewItem1.StateImageIndex = 1
-        ListViewItem2.Checked = True
-        ListViewItem2.StateImageIndex = 1
-        ListViewItem3.Checked = True
-        ListViewItem3.StateImageIndex = 1
-        ListViewItem4.Checked = True
-        ListViewItem4.StateImageIndex = 1
-        ListViewItem5.Checked = True
-        ListViewItem5.StateImageIndex = 1
-        ListViewItem6.Checked = True
-        ListViewItem6.StateImageIndex = 1
-        ListViewItem7.Checked = True
-        ListViewItem7.StateImageIndex = 1
-        ListViewItem8.Checked = True
-        ListViewItem8.StateImageIndex = 1
-        ListViewItem9.Checked = True
-        ListViewItem9.StateImageIndex = 1
-        ListViewItem10.Checked = True
-        ListViewItem10.StateImageIndex = 1
-        ListViewItem11.Checked = True
-        ListViewItem11.StateImageIndex = 1
-        ListViewItem12.Checked = True
-        ListViewItem12.StateImageIndex = 1
-        ListViewItem13.Checked = True
-        ListViewItem13.StateImageIndex = 1
-        Me.StartSelector.Items.AddRange(New System.Windows.Forms.ListViewItem() {ListViewItem1, ListViewItem2, ListViewItem3, ListViewItem4, ListViewItem5, ListViewItem6, ListViewItem7, ListViewItem8, ListViewItem9, ListViewItem10, ListViewItem11, ListViewItem12, ListViewItem13})
-        Me.StartSelector.Location = New System.Drawing.Point(264, 446)
+        ListViewItem30.Checked = True
+        ListViewItem30.StateImageIndex = 1
+        ListViewItem31.Checked = True
+        ListViewItem31.StateImageIndex = 1
+        ListViewItem32.Checked = True
+        ListViewItem32.StateImageIndex = 1
+        ListViewItem33.Checked = True
+        ListViewItem33.StateImageIndex = 1
+        ListViewItem34.Checked = True
+        ListViewItem34.StateImageIndex = 1
+        ListViewItem35.Checked = True
+        ListViewItem35.StateImageIndex = 1
+        ListViewItem36.Checked = True
+        ListViewItem36.StateImageIndex = 1
+        ListViewItem37.Checked = True
+        ListViewItem37.StateImageIndex = 1
+        ListViewItem38.Checked = True
+        ListViewItem38.StateImageIndex = 1
+        ListViewItem39.Checked = True
+        ListViewItem39.StateImageIndex = 1
+        ListViewItem40.Checked = True
+        ListViewItem40.StateImageIndex = 1
+        ListViewItem41.Checked = True
+        ListViewItem41.StateImageIndex = 1
+        ListViewItem42.Checked = True
+        ListViewItem42.StateImageIndex = 1
+        Me.StartSelector.Items.AddRange(New System.Windows.Forms.ListViewItem() {ListViewItem30, ListViewItem31, ListViewItem32, ListViewItem33, ListViewItem34, ListViewItem35, ListViewItem36, ListViewItem37, ListViewItem38, ListViewItem39, ListViewItem40, ListViewItem41, ListViewItem42})
+        Me.StartSelector.Location = New System.Drawing.Point(662, 303)
         Me.StartSelector.MultiSelect = False
         Me.StartSelector.Name = "StartSelector"
         Me.StartSelector.Size = New System.Drawing.Size(75, 103)
@@ -314,34 +314,34 @@ Partial Class BookingForm
         Me.EndSelector.CheckBoxes = True
         Me.EndSelector.HeaderStyle = System.Windows.Forms.ColumnHeaderStyle.None
         Me.EndSelector.HideSelection = False
-        ListViewItem14.Checked = True
-        ListViewItem14.StateImageIndex = 1
-        ListViewItem15.Checked = True
-        ListViewItem15.StateImageIndex = 1
-        ListViewItem16.Checked = True
-        ListViewItem16.StateImageIndex = 1
-        ListViewItem17.Checked = True
-        ListViewItem17.StateImageIndex = 1
-        ListViewItem18.Checked = True
-        ListViewItem18.StateImageIndex = 1
-        ListViewItem19.Checked = True
-        ListViewItem19.StateImageIndex = 1
-        ListViewItem20.Checked = True
-        ListViewItem20.StateImageIndex = 1
-        ListViewItem21.Checked = True
-        ListViewItem21.StateImageIndex = 1
-        ListViewItem22.Checked = True
-        ListViewItem22.StateImageIndex = 1
-        ListViewItem23.Checked = True
-        ListViewItem23.StateImageIndex = 1
-        ListViewItem24.StateImageIndex = 0
-        ListViewItem25.StateImageIndex = 0
-        ListViewItem26.StateImageIndex = 0
-        ListViewItem27.StateImageIndex = 0
-        ListViewItem28.StateImageIndex = 0
-        ListViewItem29.StateImageIndex = 0
-        Me.EndSelector.Items.AddRange(New System.Windows.Forms.ListViewItem() {ListViewItem14, ListViewItem15, ListViewItem16, ListViewItem17, ListViewItem18, ListViewItem19, ListViewItem20, ListViewItem21, ListViewItem22, ListViewItem23, ListViewItem24, ListViewItem25, ListViewItem26, ListViewItem27, ListViewItem28, ListViewItem29})
-        Me.EndSelector.Location = New System.Drawing.Point(483, 445)
+        ListViewItem43.Checked = True
+        ListViewItem43.StateImageIndex = 1
+        ListViewItem44.Checked = True
+        ListViewItem44.StateImageIndex = 1
+        ListViewItem45.Checked = True
+        ListViewItem45.StateImageIndex = 1
+        ListViewItem46.Checked = True
+        ListViewItem46.StateImageIndex = 1
+        ListViewItem47.Checked = True
+        ListViewItem47.StateImageIndex = 1
+        ListViewItem48.Checked = True
+        ListViewItem48.StateImageIndex = 1
+        ListViewItem49.Checked = True
+        ListViewItem49.StateImageIndex = 1
+        ListViewItem50.Checked = True
+        ListViewItem50.StateImageIndex = 1
+        ListViewItem51.Checked = True
+        ListViewItem51.StateImageIndex = 1
+        ListViewItem52.Checked = True
+        ListViewItem52.StateImageIndex = 1
+        ListViewItem53.StateImageIndex = 0
+        ListViewItem54.StateImageIndex = 0
+        ListViewItem55.StateImageIndex = 0
+        ListViewItem56.StateImageIndex = 0
+        ListViewItem57.StateImageIndex = 0
+        ListViewItem58.StateImageIndex = 0
+        Me.EndSelector.Items.AddRange(New System.Windows.Forms.ListViewItem() {ListViewItem43, ListViewItem44, ListViewItem45, ListViewItem46, ListViewItem47, ListViewItem48, ListViewItem49, ListViewItem50, ListViewItem51, ListViewItem52, ListViewItem53, ListViewItem54, ListViewItem55, ListViewItem56, ListViewItem57, ListViewItem58})
+        Me.EndSelector.Location = New System.Drawing.Point(881, 302)
         Me.EndSelector.MultiSelect = False
         Me.EndSelector.Name = "EndSelector"
         Me.EndSelector.Size = New System.Drawing.Size(75, 104)
@@ -354,7 +354,7 @@ Partial Class BookingForm
         Me.StartTimeLabel.BackColor = System.Drawing.SystemColors.ButtonShadow
         Me.StartTimeLabel.BorderStyle = System.Windows.Forms.BorderStyle.None
         Me.StartTimeLabel.Font = New System.Drawing.Font("Microsoft Sans Serif", 15.75!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(238, Byte))
-        Me.StartTimeLabel.Location = New System.Drawing.Point(129, 445)
+        Me.StartTimeLabel.Location = New System.Drawing.Point(527, 302)
         Me.StartTimeLabel.Name = "StartTimeLabel"
         Me.StartTimeLabel.Size = New System.Drawing.Size(101, 24)
         Me.StartTimeLabel.TabIndex = 25
@@ -365,7 +365,7 @@ Partial Class BookingForm
         Me.EndTimeLabel.BackColor = System.Drawing.SystemColors.ButtonShadow
         Me.EndTimeLabel.BorderStyle = System.Windows.Forms.BorderStyle.None
         Me.EndTimeLabel.Font = New System.Drawing.Font("Microsoft Sans Serif", 15.75!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(238, Byte))
-        Me.EndTimeLabel.Location = New System.Drawing.Point(360, 446)
+        Me.EndTimeLabel.Location = New System.Drawing.Point(758, 303)
         Me.EndTimeLabel.Name = "EndTimeLabel"
         Me.EndTimeLabel.Size = New System.Drawing.Size(101, 24)
         Me.EndTimeLabel.TabIndex = 26
@@ -376,9 +376,10 @@ Partial Class BookingForm
         Me.ReceptionBoxLabel.BackColor = System.Drawing.SystemColors.ButtonShadow
         Me.ReceptionBoxLabel.BorderStyle = System.Windows.Forms.BorderStyle.None
         Me.ReceptionBoxLabel.Font = New System.Drawing.Font("Microsoft Sans Serif", 15.75!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(238, Byte))
-        Me.ReceptionBoxLabel.Location = New System.Drawing.Point(30, 580)
+        Me.ReceptionBoxLabel.Location = New System.Drawing.Point(73, 277)
+        Me.ReceptionBoxLabel.Multiline = True
         Me.ReceptionBoxLabel.Name = "ReceptionBoxLabel"
-        Me.ReceptionBoxLabel.Size = New System.Drawing.Size(200, 24)
+        Me.ReceptionBoxLabel.Size = New System.Drawing.Size(102, 59)
         Me.ReceptionBoxLabel.TabIndex = 27
         Me.ReceptionBoxLabel.Text = "Estimated reception:"
         '
@@ -386,9 +387,9 @@ Partial Class BookingForm
         '
         Me.ReceptionBox.BorderStyle = System.Windows.Forms.BorderStyle.None
         Me.ReceptionBox.Font = New System.Drawing.Font("Microsoft Sans Serif", 15.75!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(238, Byte))
-        Me.ReceptionBox.Location = New System.Drawing.Point(264, 583)
+        Me.ReceptionBox.Location = New System.Drawing.Point(212, 293)
         Me.ReceptionBox.Name = "ReceptionBox"
-        Me.ReceptionBox.Size = New System.Drawing.Size(279, 24)
+        Me.ReceptionBox.Size = New System.Drawing.Size(237, 24)
         Me.ReceptionBox.TabIndex = 28
         '
         'BookingForm
@@ -397,7 +398,7 @@ Partial Class BookingForm
         Me.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font
         Me.AutoSize = True
         Me.BackColor = System.Drawing.SystemColors.ButtonShadow
-        Me.ClientSize = New System.Drawing.Size(779, 937)
+        Me.ClientSize = New System.Drawing.Size(974, 659)
         Me.Controls.Add(Me.ReceptionBox)
         Me.Controls.Add(Me.ReceptionBoxLabel)
         Me.Controls.Add(Me.EndTimeLabel)
